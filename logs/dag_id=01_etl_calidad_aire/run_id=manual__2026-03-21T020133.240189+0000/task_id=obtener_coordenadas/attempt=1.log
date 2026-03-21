@@ -1,0 +1,29 @@
+[2026-03-21T02:01:34.583+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: 01_etl_calidad_aire.obtener_coordenadas manual__2026-03-21T02:01:33.240189+00:00 [queued]>
+[2026-03-21T02:01:34.589+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: 01_etl_calidad_aire.obtener_coordenadas manual__2026-03-21T02:01:33.240189+00:00 [queued]>
+[2026-03-21T02:01:34.589+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-21T02:01:34.599+0000] {taskinstance.py:2191} INFO - Executing <Task(_PythonDecoratedOperator): obtener_coordenadas> on 2026-03-21 02:01:33.240189+00:00
+[2026-03-21T02:01:34.603+0000] {standard_task_runner.py:60} INFO - Started process 550 to run task
+[2026-03-21T02:01:34.605+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', '01_etl_calidad_aire', 'obtener_coordenadas', 'manual__2026-03-21T02:01:33.240189+00:00', '--job-id', '38', '--raw', '--subdir', 'DAGS_FOLDER/01_etl_calidad_aire.py', '--cfg-path', '/tmp/tmpgsz072ao']
+[2026-03-21T02:01:34.607+0000] {standard_task_runner.py:88} INFO - Job 38: Subtask obtener_coordenadas
+[2026-03-21T02:01:34.664+0000] {task_command.py:423} INFO - Running <TaskInstance: 01_etl_calidad_aire.obtener_coordenadas manual__2026-03-21T02:01:33.240189+00:00 [running]> on host f36889be3d6d
+[2026-03-21T02:01:34.848+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='maestria_bigdata' AIRFLOW_CTX_DAG_ID='01_etl_calidad_aire' AIRFLOW_CTX_TASK_ID='obtener_coordenadas' AIRFLOW_CTX_EXECUTION_DATE='2026-03-21T02:01:33.240189+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-21T02:01:33.240189+00:00'
+[2026-03-21T02:01:34.850+0000] {logging_mixin.py:188} INFO - Obteniendo coordenadas para: Loja,EC
+[2026-03-21T02:01:35.259+0000] {logging_mixin.py:188} INFO - Coordenadas: Loja lat=-3.996845, lon=-79.2016661
+[2026-03-21T02:01:35.259+0000] {logging_mixin.py:188} INFO - [
+    {
+        "name": "Loja",
+        "local_names": {
+            "es": "Loja",
+            "ascii": "City of Loja",
+            "feature_name": "City of Loja"
+        },
+        "lat": -3.996845,
+        "lon": -79.2016661,
+        "country": "EC",
+        "state": "Loja"
+    }
+]
+[2026-03-21T02:01:35.260+0000] {python.py:201} INFO - Done. Returned value was: {'lat': -3.996845, 'lon': -79.2016661, 'ciudad': 'Loja'}
+[2026-03-21T02:01:35.306+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=01_etl_calidad_aire, task_id=obtener_coordenadas, execution_date=20260321T020133, start_date=20260321T020134, end_date=20260321T020135
+[2026-03-21T02:01:35.340+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-21T02:01:35.357+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

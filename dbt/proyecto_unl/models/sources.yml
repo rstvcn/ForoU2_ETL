@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: semillas
+    schema: public
+    description: "Datos de referencia estáticos cargados via dbt seed"
+    tables:
+      - name: calidad_aire
+        description: "Indices ICA y PM2.5 por ciudad"
+        columns:
+          - name: ciudad_id
+            data_tests: [not_null]
+          - name: indice_ica
+            data_tests: [not_null]
+          - name: particulas_pm25
+            data_tests: [not_null]

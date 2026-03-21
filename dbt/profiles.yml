@@ -1,0 +1,12 @@
+proyecto_unl:
+  outputs:
+    dev:
+      type: postgres
+      host: postgres_warehouse
+      port: 5432
+      dbname: db_warehouse
+      user: user_dbt
+      pass: password_dbt
+      schema: public
+      threads: 1
+  target: dev

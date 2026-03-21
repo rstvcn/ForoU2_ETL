@@ -1,0 +1,18 @@
+[2026-03-21T02:01:37.483+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: 01_etl_calidad_aire.transformar_datos manual__2026-03-21T02:01:33.240189+00:00 [queued]>
+[2026-03-21T02:01:37.489+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: 01_etl_calidad_aire.transformar_datos manual__2026-03-21T02:01:33.240189+00:00 [queued]>
+[2026-03-21T02:01:37.490+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-21T02:01:37.498+0000] {taskinstance.py:2191} INFO - Executing <Task(_PythonDecoratedOperator): transformar_datos> on 2026-03-21 02:01:33.240189+00:00
+[2026-03-21T02:01:37.502+0000] {standard_task_runner.py:60} INFO - Started process 556 to run task
+[2026-03-21T02:01:37.505+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', '01_etl_calidad_aire', 'transformar_datos', 'manual__2026-03-21T02:01:33.240189+00:00', '--job-id', '40', '--raw', '--subdir', 'DAGS_FOLDER/01_etl_calidad_aire.py', '--cfg-path', '/tmp/tmpxz49_3gk']
+[2026-03-21T02:01:37.506+0000] {standard_task_runner.py:88} INFO - Job 40: Subtask transformar_datos
+[2026-03-21T02:01:37.558+0000] {task_command.py:423} INFO - Running <TaskInstance: 01_etl_calidad_aire.transformar_datos manual__2026-03-21T02:01:33.240189+00:00 [running]> on host f36889be3d6d
+[2026-03-21T02:01:37.728+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='maestria_bigdata' AIRFLOW_CTX_DAG_ID='01_etl_calidad_aire' AIRFLOW_CTX_TASK_ID='transformar_datos' AIRFLOW_CTX_EXECUTION_DATE='2026-03-21T02:01:33.240189+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-21T02:01:33.240189+00:00'
+[2026-03-21T02:01:37.730+0000] {logging_mixin.py:188} INFO - Leyendo archivo crudo desde: /opt/***/dags/data_lake/air_quality/raw/aire_crudo.json
+[2026-03-21T02:01:37.736+0000] {logging_mixin.py:188} INFO - 
+DATOS TRANSFORMADOS:
+[2026-03-21T02:01:37.741+0000] {logging_mixin.py:188} INFO -   ciudad       fecha_registro          fecha_carga  aqi aqi_descripcion     co  no   no2     o3  so2  pm2_5  pm10   nh3
+0   Loja  2026-03-21 02:01:38  2026-03-21 02:01:37    1           Buena  88.64   0  1.31  25.63  0.3   4.59  17.7  0.41
+[2026-03-21T02:01:37.785+0000] {python.py:201} INFO - Done. Returned value was: /opt/***/dags/data_lake/air_quality/clean/aire_limpio.parquet
+[2026-03-21T02:01:37.803+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=01_etl_calidad_aire, task_id=transformar_datos, execution_date=20260321T020133, start_date=20260321T020137, end_date=20260321T020137
+[2026-03-21T02:01:37.838+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-21T02:01:37.851+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

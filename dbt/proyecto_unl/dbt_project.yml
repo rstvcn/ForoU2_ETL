@@ -1,0 +1,27 @@
+name: 'proyecto_unl'
+version: '1.0.0'
+profile: 'proyecto_unl'
+
+model-paths:    ["models"]
+analysis-paths: ["analyses"]
+test-paths:     ["tests"]
+seed-paths:     ["seeds"]
+macro-paths:    ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  proyecto_unl:
+    staging:
+      +materialized: view
+      +schema: public
+    marts:
+      +materialized: table
+      +schema: public
+
+seeds:
+  proyecto_unl:
+    +schema: public

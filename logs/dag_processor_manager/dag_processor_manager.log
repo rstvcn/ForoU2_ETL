@@ -1,0 +1,1747 @@
+[2026-03-21T01:32:51.118+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-03-21T01:32:51.119+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-03-21T01:32:51.120+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-21T01:32:51.121+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:32:51.306+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:32:51.543+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/00_etl_basico_opa.py                             0           0
+/opt/airflow/dags/00_test_etl.py            193  0.15s             0           0
+/opt/airflow/dags/01_etl_calidad_aire.py    196  0.08s             0           0
+================================================================================
+[2026-03-21T01:33:24.380+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.61s           2026-03-21T01:33:23
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.41s           2026-03-21T01:33:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.81s           2026-03-21T01:33:23
+================================================================================
+[2026-03-21T01:33:57.003+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T01:33:54
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.21s           2026-03-21T01:33:53
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T01:33:53
+================================================================================
+[2026-03-21T01:34:15.411+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-03-21T01:35:36.010+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-03-21T01:35:36.011+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-03-21T01:35:36.011+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-21T01:35:36.012+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:35:36.118+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:35:36.217+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/00_etl_basico_opa.py                             0           0
+/opt/airflow/dags/00_test_etl.py            191  0.06s             0           0
+/opt/airflow/dags/01_etl_calidad_aire.py    194  0.04s             0           0
+================================================================================
+[2026-03-21T01:36:09.561+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.65s           2026-03-21T01:36:07
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.43s           2026-03-21T01:36:06
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.76s           2026-03-21T01:36:07
+================================================================================
+[2026-03-21T01:36:43.086+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T01:36:38
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.18s           2026-03-21T01:36:37
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.36s           2026-03-21T01:36:38
+================================================================================
+[2026-03-21T01:37:15.707+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.50s           2026-03-21T01:37:08
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.24s           2026-03-21T01:37:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.51s           2026-03-21T01:37:08
+================================================================================
+[2026-03-21T01:37:48.616+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.67s           2026-03-21T01:37:39
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.24s           2026-03-21T01:37:38
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.68s           2026-03-21T01:37:39
+================================================================================
+[2026-03-21T01:38:21.456+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.47s           2026-03-21T01:38:10
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.28s           2026-03-21T01:38:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T01:38:10
+================================================================================
+[2026-03-21T01:38:54.089+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T01:38:40
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.27s           2026-03-21T01:38:39
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.54s           2026-03-21T01:38:40
+================================================================================
+[2026-03-21T01:39:26.674+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.55s           2026-03-21T01:39:12
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.22s           2026-03-21T01:39:12
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.58s           2026-03-21T01:39:12
+================================================================================
+[2026-03-21T01:39:59.990+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.32s           2026-03-21T01:39:44
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.20s           2026-03-21T01:39:44
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T01:39:44
+================================================================================
+[2026-03-21T01:40:32.587+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.66s           2026-03-21T01:40:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.27s           2026-03-21T01:40:16
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.68s           2026-03-21T01:40:17
+================================================================================
+[2026-03-21T01:40:36.694+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:40:37.115+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:41:06.046+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T01:40:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.25s           2026-03-21T01:40:49
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.54s           2026-03-21T01:40:49
+================================================================================
+[2026-03-21T01:41:38.780+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.50s           2026-03-21T01:41:22
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.27s           2026-03-21T01:41:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.64s           2026-03-21T01:41:22
+================================================================================
+[2026-03-21T01:42:11.241+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.56s           2026-03-21T01:41:55
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.23s           2026-03-21T01:41:54
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.60s           2026-03-21T01:41:54
+================================================================================
+[2026-03-21T01:42:43.726+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.51s           2026-03-21T01:42:27
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.25s           2026-03-21T01:42:27
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.57s           2026-03-21T01:42:27
+================================================================================
+[2026-03-21T01:47:49.303+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-03-21T01:47:49.304+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-03-21T01:47:49.305+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-21T01:47:49.305+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:47:49.406+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:47:49.522+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/00_etl_basico_opa.py                             0           0
+/opt/airflow/dags/00_test_etl.py            191  0.08s             0           0
+/opt/airflow/dags/01_etl_calidad_aire.py    194  0.04s             0           0
+================================================================================
+[2026-03-21T01:48:22.343+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.85s           2026-03-21T01:48:21
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.51s           2026-03-21T01:48:20
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  1.00s           2026-03-21T01:48:21
+================================================================================
+[2026-03-21T01:48:53.903+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-03-21T01:50:29.081+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-03-21T01:50:29.081+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-03-21T01:50:29.082+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-21T01:50:29.082+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:50:29.199+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:50:29.312+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/00_etl_basico_opa.py                             0           0
+/opt/airflow/dags/00_test_etl.py            191  0.08s             0           0
+/opt/airflow/dags/01_etl_calidad_aire.py    194  0.05s             0           0
+================================================================================
+[2026-03-21T01:51:02.782+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.58s           2026-03-21T01:51:00
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.40s           2026-03-21T01:51:00
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.90s           2026-03-21T01:51:00
+================================================================================
+[2026-03-21T01:51:35.657+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T01:51:32
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.20s           2026-03-21T01:51:32
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T01:51:32
+================================================================================
+[2026-03-21T01:52:07.542+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.71s           2026-03-21T01:52:04
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.28s           2026-03-21T01:52:03
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.77s           2026-03-21T01:52:04
+================================================================================
+[2026-03-21T01:52:40.188+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T01:52:37
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.24s           2026-03-21T01:52:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.53s           2026-03-21T01:52:37
+================================================================================
+[2026-03-21T01:53:12.856+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.59s           2026-03-21T01:53:10
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.22s           2026-03-21T01:53:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.52s           2026-03-21T01:53:09
+================================================================================
+[2026-03-21T01:53:46.297+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.25s           2026-03-21T01:53:41
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T01:53:41
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T01:53:41
+================================================================================
+[2026-03-21T01:54:19.403+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.27s           2026-03-21T01:54:14
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T01:54:14
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.27s           2026-03-21T01:54:14
+================================================================================
+[2026-03-21T01:54:52.557+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.28s           2026-03-21T01:54:46
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.12s           2026-03-21T01:54:46
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.29s           2026-03-21T01:54:46
+================================================================================
+[2026-03-21T01:55:25.428+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.33s           2026-03-21T01:55:19
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T01:55:19
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T01:55:19
+================================================================================
+[2026-03-21T01:55:29.451+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T01:55:29.659+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T01:55:58.640+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.26s           2026-03-21T01:55:51
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T01:55:51
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T01:55:51
+================================================================================
+[2026-03-21T01:56:32.114+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.55s           2026-03-21T01:56:25
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.17s           2026-03-21T01:56:24
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.48s           2026-03-21T01:56:25
+================================================================================
+[2026-03-21T01:57:04.986+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.32s           2026-03-21T01:56:57
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T01:56:56
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T01:56:57
+================================================================================
+[2026-03-21T01:57:38.225+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.27s           2026-03-21T01:57:29
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T01:57:28
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.28s           2026-03-21T01:57:29
+================================================================================
+[2026-03-21T01:58:11.292+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T01:58:02
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T01:58:02
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.30s           2026-03-21T01:58:02
+================================================================================
+[2026-03-21T01:58:44.152+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.32s           2026-03-21T01:58:34
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T01:58:34
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T01:58:34
+================================================================================
+[2026-03-21T01:59:17.211+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.31s           2026-03-21T01:59:07
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T01:59:06
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.29s           2026-03-21T01:59:07
+================================================================================
+[2026-03-21T01:59:50.479+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.32s           2026-03-21T01:59:39
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T01:59:39
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.34s           2026-03-21T01:59:39
+================================================================================
+[2026-03-21T02:00:23.604+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.48s           2026-03-21T02:00:12
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:00:12
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.49s           2026-03-21T02:00:12
+================================================================================
+[2026-03-21T02:00:29.638+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:00:29.785+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:00:56.230+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.84s           2026-03-21T02:00:45
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.22s           2026-03-21T02:00:44
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.76s           2026-03-21T02:00:45
+================================================================================
+[2026-03-21T02:01:29.276+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:01:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:01:16
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.30s           2026-03-21T02:01:17
+================================================================================
+[2026-03-21T02:02:02.557+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:01:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:01:49
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:01:49
+================================================================================
+[2026-03-21T02:02:35.429+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.27s           2026-03-21T02:02:22
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:02:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T02:02:22
+================================================================================
+[2026-03-21T02:03:08.490+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:02:54
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:02:54
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.30s           2026-03-21T02:02:54
+================================================================================
+[2026-03-21T02:03:41.665+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T02:03:27
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:03:27
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T02:03:27
+================================================================================
+[2026-03-21T02:04:14.675+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.26s           2026-03-21T02:03:59
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:03:59
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.28s           2026-03-21T02:03:59
+================================================================================
+[2026-03-21T02:04:47.516+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:04:32
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:04:32
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.28s           2026-03-21T02:04:32
+================================================================================
+[2026-03-21T02:05:20.793+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.52s           2026-03-21T02:05:04
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.12s           2026-03-21T02:05:04
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.50s           2026-03-21T02:05:04
+================================================================================
+[2026-03-21T02:05:29.845+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:05:29.931+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:05:53.884+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.29s           2026-03-21T02:05:36
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:05:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.29s           2026-03-21T02:05:36
+================================================================================
+[2026-03-21T02:06:26.865+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:06:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:06:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.29s           2026-03-21T02:06:09
+================================================================================
+[2026-03-21T02:06:59.239+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:06:42
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:06:41
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.35s           2026-03-21T02:06:41
+================================================================================
+[2026-03-21T02:07:31.956+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.24s           2026-03-21T02:07:13
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:07:13
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T02:07:13
+================================================================================
+[2026-03-21T02:08:05.161+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:07:47
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:07:46
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T02:07:47
+================================================================================
+[2026-03-21T02:08:38.076+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:08:19
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:08:18
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:08:18
+================================================================================
+[2026-03-21T02:09:10.918+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.28s           2026-03-21T02:08:52
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:08:51
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.27s           2026-03-21T02:08:51
+================================================================================
+[2026-03-21T02:09:43.728+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.34s           2026-03-21T02:09:23
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:09:23
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.26s           2026-03-21T02:09:23
+================================================================================
+[2026-03-21T02:10:16.094+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T02:09:55
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.21s           2026-03-21T02:09:55
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.60s           2026-03-21T02:09:55
+================================================================================
+[2026-03-21T02:10:29.940+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:10:30.056+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:10:48.951+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.31s           2026-03-21T02:10:28
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:10:28
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.28s           2026-03-21T02:10:28
+================================================================================
+[2026-03-21T02:11:21.907+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:11:00
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:11:00
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:11:00
+================================================================================
+[2026-03-21T02:11:54.944+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:11:32
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:11:32
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:11:32
+================================================================================
+[2026-03-21T02:12:28.000+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.28s           2026-03-21T02:12:05
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.20s           2026-03-21T02:12:05
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T02:12:05
+================================================================================
+[2026-03-21T02:13:01.029+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.48s           2026-03-21T02:12:38
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:12:37
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:12:37
+================================================================================
+[2026-03-21T02:13:34.023+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T02:13:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:13:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:13:09
+================================================================================
+[2026-03-21T02:14:06.909+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.34s           2026-03-21T02:13:42
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:13:42
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.31s           2026-03-21T02:13:42
+================================================================================
+[2026-03-21T02:14:39.916+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:14:14
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:14:14
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:14:14
+================================================================================
+[2026-03-21T02:15:12.935+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:14:47
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:14:47
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.46s           2026-03-21T02:14:47
+================================================================================
+[2026-03-21T02:15:30.206+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:15:30.321+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:15:45.010+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.30s           2026-03-21T02:15:19
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:15:18
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:15:19
+================================================================================
+[2026-03-21T02:16:17.844+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T02:15:51
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:15:51
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T02:15:51
+================================================================================
+[2026-03-21T02:16:50.933+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:16:24
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.25s           2026-03-21T02:16:23
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:16:24
+================================================================================
+[2026-03-21T02:17:23.864+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:16:56
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:16:56
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:16:56
+================================================================================
+[2026-03-21T02:17:56.962+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:17:29
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:17:29
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:17:29
+================================================================================
+[2026-03-21T02:18:30.229+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T02:18:02
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:18:01
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:18:02
+================================================================================
+[2026-03-21T02:19:03.652+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:18:34
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:18:33
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:18:34
+================================================================================
+[2026-03-21T02:19:38.824+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:19:07
+/opt/airflow/dags/00_test_etl.py           1163  0.02s             1           0  0.09s           2026-03-21T02:19:06
+/opt/airflow/dags/01_etl_calidad_aire.py   1166  0.00s             1           0  0.41s           2026-03-21T02:19:07
+================================================================================
+[2026-03-21T02:20:11.652+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py     1189  0.34s             1           0  0.49s           2026-03-21T02:19:39
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:20:11
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T02:20:11
+================================================================================
+[2026-03-21T02:20:30.805+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:20:30.928+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:20:44.913+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:20:43
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:20:43
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:20:43
+================================================================================
+[2026-03-21T02:21:18.041+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.45s           2026-03-21T02:21:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:21:16
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:21:17
+================================================================================
+[2026-03-21T02:21:51.156+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T02:21:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.12s           2026-03-21T02:21:48
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T02:21:49
+================================================================================
+[2026-03-21T02:22:24.455+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:22:21
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:22:21
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:22:21
+================================================================================
+[2026-03-21T02:22:57.818+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:22:54
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:22:51
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:22:54
+================================================================================
+[2026-03-21T02:23:30.978+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:23:26
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:23:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:23:26
+================================================================================
+[2026-03-21T02:24:03.671+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.48s           2026-03-21T02:23:59
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:23:52
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.49s           2026-03-21T02:23:59
+================================================================================
+[2026-03-21T02:24:36.712+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:24:31
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:24:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:24:31
+================================================================================
+[2026-03-21T02:25:09.769+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:25:04
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.07s           2026-03-21T02:24:53
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:25:04
+================================================================================
+[2026-03-21T02:25:31.288+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:25:31.342+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:25:42.354+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:25:37
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:25:23
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:25:37
+================================================================================
+[2026-03-21T02:26:15.158+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:26:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:25:53
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:26:09
+================================================================================
+[2026-03-21T02:26:47.731+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:26:41
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.07s           2026-03-21T02:26:23
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:26:41
+================================================================================
+[2026-03-21T02:27:20.498+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:27:14
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:26:53
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:27:14
+================================================================================
+[2026-03-21T02:27:53.330+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.45s           2026-03-21T02:27:46
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.07s           2026-03-21T02:27:24
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T02:27:46
+================================================================================
+[2026-03-21T02:28:26.438+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:28:19
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.17s           2026-03-21T02:28:25
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:28:19
+================================================================================
+[2026-03-21T02:28:59.732+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:28:51
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.07s           2026-03-21T02:28:55
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:28:51
+================================================================================
+[2026-03-21T02:29:32.919+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:29:24
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.13s           2026-03-21T02:29:25
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:29:24
+================================================================================
+[2026-03-21T02:30:06.110+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:29:57
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:29:56
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T02:29:57
+================================================================================
+[2026-03-21T02:30:31.298+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:30:31.383+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:30:39.443+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:30:29
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:30:28
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:30:29
+================================================================================
+[2026-03-21T02:31:12.586+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:31:02
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:31:02
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T02:31:02
+================================================================================
+[2026-03-21T02:31:45.792+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:31:34
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:31:34
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:31:34
+================================================================================
+[2026-03-21T02:32:18.915+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:32:06
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.18s           2026-03-21T02:32:06
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.48s           2026-03-21T02:32:06
+================================================================================
+[2026-03-21T02:32:52.112+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:32:40
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:32:39
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:32:40
+================================================================================
+[2026-03-21T02:33:25.295+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:33:12
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:33:11
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:33:12
+================================================================================
+[2026-03-21T02:33:58.512+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:33:44
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:33:44
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:33:44
+================================================================================
+[2026-03-21T02:34:31.441+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:34:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:34:17
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T02:34:17
+================================================================================
+[2026-03-21T02:35:04.838+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T02:34:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.12s           2026-03-21T02:34:49
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:34:49
+================================================================================
+[2026-03-21T02:35:31.947+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:35:32.040+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:35:38.102+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:35:21
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:35:21
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:35:21
+================================================================================
+[2026-03-21T02:36:11.214+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:35:55
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.12s           2026-03-21T02:35:54
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:35:55
+================================================================================
+[2026-03-21T02:36:44.220+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.46s           2026-03-21T02:36:27
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.15s           2026-03-21T02:36:26
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.48s           2026-03-21T02:36:27
+================================================================================
+[2026-03-21T02:37:16.871+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:36:58
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:36:58
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:36:58
+================================================================================
+[2026-03-21T02:37:49.948+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:37:31
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.26s           2026-03-21T02:37:30
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:37:31
+================================================================================
+[2026-03-21T02:38:22.906+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:38:03
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:38:03
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:38:03
+================================================================================
+[2026-03-21T02:38:55.990+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.59s           2026-03-21T02:38:36
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:38:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.60s           2026-03-21T02:38:36
+================================================================================
+[2026-03-21T02:39:28.931+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:39:08
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:39:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:39:08
+================================================================================
+[2026-03-21T02:40:01.871+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:39:40
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:39:40
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:39:40
+================================================================================
+[2026-03-21T02:40:32.783+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:40:32.867+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:40:34.897+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:40:12
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:40:12
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:40:12
+================================================================================
+[2026-03-21T02:41:07.804+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:40:45
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:40:45
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:40:45
+================================================================================
+[2026-03-21T02:41:40.702+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:41:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:41:17
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.36s           2026-03-21T02:41:17
+================================================================================
+[2026-03-21T02:42:13.643+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:41:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:41:49
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:41:49
+================================================================================
+[2026-03-21T02:42:46.568+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.36s           2026-03-21T02:42:22
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:42:22
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T02:42:22
+================================================================================
+[2026-03-21T02:43:19.475+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:42:54
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:42:53
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:42:54
+================================================================================
+[2026-03-21T02:43:52.419+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:43:26
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:43:25
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:43:26
+================================================================================
+[2026-03-21T02:44:25.389+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:43:59
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:43:58
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:43:59
+================================================================================
+[2026-03-21T02:44:58.315+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:44:31
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:44:30
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:44:31
+================================================================================
+[2026-03-21T02:45:30.890+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:45:03
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:45:03
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:45:03
+================================================================================
+[2026-03-21T02:45:36.131+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:45:36.213+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:46:04.841+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:45:36
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:45:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:45:36
+================================================================================
+[2026-03-21T02:46:38.489+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:46:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:46:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:46:08
+================================================================================
+[2026-03-21T02:47:14.206+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.47s           2026-03-21T02:46:42
+/opt/airflow/dags/00_test_etl.py           2035  0.02s             1           0  0.09s           2026-03-21T02:46:41
+/opt/airflow/dags/01_etl_calidad_aire.py   2038  0.00s             1           0  0.41s           2026-03-21T02:46:42
+================================================================================
+[2026-03-21T02:47:47.244+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                   PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py     2061  0.48s             1           0  0.38s           2026-03-21T02:47:14
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:47:46
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.56s           2026-03-21T02:47:47
+================================================================================
+[2026-03-21T02:48:20.842+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T02:48:19
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.27s           2026-03-21T02:48:19
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:48:19
+================================================================================
+[2026-03-21T02:48:54.139+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:48:53
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:48:52
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:48:53
+================================================================================
+[2026-03-21T02:49:27.691+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:49:25
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:49:25
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T02:49:25
+================================================================================
+[2026-03-21T02:50:01.285+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:49:58
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:49:57
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:49:58
+================================================================================
+[2026-03-21T02:50:34.749+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:50:31
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:50:31
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:50:31
+================================================================================
+[2026-03-21T02:50:36.761+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:50:36.925+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:51:08.377+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T02:51:04
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T02:51:03
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.44s           2026-03-21T02:51:04
+================================================================================
+[2026-03-21T02:51:41.991+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:51:37
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:51:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.35s           2026-03-21T02:51:36
+================================================================================
+[2026-03-21T02:52:15.706+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  2.61s           2026-03-21T02:52:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:52:07
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.64s           2026-03-21T02:52:09
+================================================================================
+[2026-03-21T02:52:49.255+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:52:43
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:52:37
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:52:43
+================================================================================
+[2026-03-21T02:53:22.402+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T02:53:15
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:53:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T02:53:15
+================================================================================
+[2026-03-21T02:53:55.713+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:53:48
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:53:38
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:53:48
+================================================================================
+[2026-03-21T02:54:29.276+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T02:54:22
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:54:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:54:22
+================================================================================
+[2026-03-21T02:55:02.500+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:54:54
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:54:39
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:54:54
+================================================================================
+[2026-03-21T02:55:35.999+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:55:27
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:55:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:55:27
+================================================================================
+[2026-03-21T02:55:37.004+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T02:55:37.095+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T02:56:09.756+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:56:00
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:55:40
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T02:56:00
+================================================================================
+[2026-03-21T02:56:43.310+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:56:33
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T02:56:41
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.41s           2026-03-21T02:56:33
+================================================================================
+[2026-03-21T02:57:16.693+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:57:06
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.07s           2026-03-21T02:57:11
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T02:57:06
+================================================================================
+[2026-03-21T02:57:50.407+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T02:57:39
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:57:42
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:57:39
+================================================================================
+[2026-03-21T02:58:24.150+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T02:58:13
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:58:12
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.36s           2026-03-21T02:58:13
+================================================================================
+[2026-03-21T02:58:57.878+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.41s           2026-03-21T02:58:45
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T02:58:45
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T02:58:45
+================================================================================
+[2026-03-21T02:59:31.601+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T02:59:18
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.27s           2026-03-21T02:59:18
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.56s           2026-03-21T02:59:18
+================================================================================
+[2026-03-21T03:00:05.256+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T02:59:52
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.11s           2026-03-21T02:59:51
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T02:59:52
+================================================================================
+[2026-03-21T03:00:37.048+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T03:00:37.159+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T03:00:39.185+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T03:00:25
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T03:00:24
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T03:00:24
+================================================================================
+[2026-03-21T03:01:13.210+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.53s           2026-03-21T03:00:58
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.16s           2026-03-21T03:00:57
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.60s           2026-03-21T03:00:58
+================================================================================
+[2026-03-21T03:01:47.117+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.45s           2026-03-21T03:01:31
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.27s           2026-03-21T03:01:30
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.62s           2026-03-21T03:01:30
+================================================================================
+[2026-03-21T03:02:20.829+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T03:02:04
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.10s           2026-03-21T03:02:04
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T03:02:04
+================================================================================
+[2026-03-21T03:02:54.630+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.47s           2026-03-21T03:02:37
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:02:37
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.42s           2026-03-21T03:02:37
+================================================================================
+[2026-03-21T03:03:28.566+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T03:03:10
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.28s           2026-03-21T03:03:10
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.56s           2026-03-21T03:03:10
+================================================================================
+[2026-03-21T03:04:02.331+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T03:03:44
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:03:43
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.37s           2026-03-21T03:03:44
+================================================================================
+[2026-03-21T03:04:36.104+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.37s           2026-03-21T03:04:17
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:04:16
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.35s           2026-03-21T03:04:16
+================================================================================
+[2026-03-21T03:05:09.826+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T03:04:50
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:04:50
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T03:04:50
+================================================================================
+[2026-03-21T03:05:37.669+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T03:05:37.722+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T03:05:43.773+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.36s           2026-03-21T03:05:23
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:05:23
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T03:05:23
+================================================================================
+[2026-03-21T03:06:17.620+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T03:05:56
+/opt/airflow/dags/00_test_etl.py                                   1           0  2.28s           2026-03-21T03:05:56
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.38s           2026-03-21T03:05:56
+================================================================================
+[2026-03-21T03:06:51.441+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T03:06:30
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:06:29
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T03:06:30
+================================================================================
+[2026-03-21T03:07:25.165+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.38s           2026-03-21T03:07:03
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:07:02
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.35s           2026-03-21T03:07:02
+================================================================================
+[2026-03-21T03:07:59.037+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  2.55s           2026-03-21T03:07:35
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:07:33
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.54s           2026-03-21T03:07:35
+================================================================================
+[2026-03-21T03:08:33.002+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.40s           2026-03-21T03:08:09
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:08:04
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.40s           2026-03-21T03:08:09
+================================================================================
+[2026-03-21T03:09:06.603+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T03:08:42
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.24s           2026-03-21T03:09:05
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T03:08:42
+================================================================================
+[2026-03-21T03:09:40.438+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T03:09:16
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:09:36
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T03:09:16
+================================================================================
+[2026-03-21T03:10:14.423+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.43s           2026-03-21T03:09:49
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.09s           2026-03-21T03:10:07
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T03:09:49
+================================================================================
+[2026-03-21T03:10:37.975+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-21T03:10:38.055+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-21T03:10:48.130+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  2.63s           2026-03-21T03:10:22
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:10:38
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  2.65s           2026-03-21T03:10:22
+================================================================================
+[2026-03-21T03:11:21.661+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.44s           2026-03-21T03:10:55
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:11:08
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.45s           2026-03-21T03:10:55
+================================================================================
+[2026-03-21T03:11:55.065+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T03:11:29
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:11:39
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.43s           2026-03-21T03:11:29
+================================================================================
+[2026-03-21T03:12:29.014+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.39s           2026-03-21T03:12:02
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:12:09
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.39s           2026-03-21T03:12:02
+================================================================================
+[2026-03-21T03:13:03.010+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/00_etl_basico_opa.py                             1           0  0.42s           2026-03-21T03:12:35
+/opt/airflow/dags/00_test_etl.py                                   1           0  0.08s           2026-03-21T03:12:40
+/opt/airflow/dags/01_etl_calidad_aire.py                           1           0  0.46s           2026-03-21T03:12:35
+================================================================================
+[2026-03-21T03:13:29.291+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15

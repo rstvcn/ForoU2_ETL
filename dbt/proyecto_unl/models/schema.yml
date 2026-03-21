@@ -1,0 +1,70 @@
+version: 2
+
+models:
+  - name: stg_clima
+    description: "Staging de clima. Lee raw.clima, estandariza columnas y convierte temperatura a Fahrenheit."
+    columns:
+      - name: id
+        data_tests: [unique, not_null]
+      - name: ciudad
+        data_tests: [not_null]
+      - name: temperatura_c
+        description: "Temperatura en grados Celsius"
+      - name: temperatura_f
+        description: "Temperatura en grados Fahrenheit (calculada)"
+      - name: humedad_pct
+        description: "Humedad relativa 0-100%"
+      - name: fecha_carga
+        data_tests: [not_null]
+
+  - name: stg_aire
+    description: "Staging de calidad del aire. Lee raw.aire y agrega clasificacion de riesgo PM2.5."
+    columns:
+      - name: id
+        data_tests: [unique, not_null]
+      - name: ciudad
+        data_tests: [not_null]
+      - name: aqi
+        description: "Indice de calidad del aire (1=Buena, 5=Muy mala)"
+      - name: pm2_5
+        description: "Particulas finas en microg/m3"
+      - name: riesgo_pm25
+        description: "Clasificacion OMS: Seguro / Moderado / Alto / Peligroso"
+
+  - name: stg_calidad_aire
+    description: "Staging de la semilla calidad_aire.csv. Usa source() y renombra ciudad_id a nombre_ciudad."
+    columns:
+      - name: nombre_ciudad
+        description: "Nombre de la ciudad (renombrada de ciudad_id para coincidir con stg_clima)"
+        data_tests: [not_null, unique]
+      - name: indice_ica
+        description: "Indice de Calidad del Aire ICA"
+        data_tests: [not_null]
+      - name: particulas_pm25
+        description: "Concentracion PM2.5 en microg/m3"
+        data_tests: [not_null]
+
+  - name: mart_clima_resumen
+    description: "Tabla final de clima con promedios historicos por ciudad."
+    columns:
+      - name: ciudad
+        data_tests: [not_null]
+      - name: temp_promedio_c
+        description: "Temperatura promedio historica en Celsius"
+
+  - name: mart_aire_resumen
+    description: "Tabla final de calidad del aire con promedios historicos por ciudad."
+    columns:
+      - name: ciudad
+        data_tests: [not_null]
+      - name: aqi_promedio
+        description: "AQI promedio historico"
+
+  - name: fct_clima_y_aire
+    description: "Tabla de hechos final. Cruza stg_clima con stg_calidad_aire usando la macro clasificacion_aire()."
+    columns:
+      - name: ciudad
+        data_tests: [not_null]
+      - name: categoria_calidad_aire
+        description: "Categoria ICA via macro: Bueno / Moderado / Danino"
+        data_tests: [not_null]
